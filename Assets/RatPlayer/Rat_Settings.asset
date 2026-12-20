@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abebbde385ccb6145a0cdda4648c59a5, type: 3}
+  m_Name: Rat_Settings
+  m_EditorClassIdentifier: Assembly-CSharp::Rat_Data
+  walk: 1.05
+  run: 3.55
+  acceleration: 8
+  deceleration: 10
+  turnTime: 0.12
+  gravity: -20
+  terminal: 35
+  walkStrideSpeed: 0.6144
+  runStrideSpeed: 2.304
+  environment:
+    serializedVersion: 2
+    m_Bits: 4294967291
+  slope: 48
+  step: 0.16
+  snap: 0.11
+  radius: 0.216
+  standing: 1.19
+  running: 0.59
+  runOffset: 0.16
+  distance: 2.85
+  targetHeight: 0.67
+  pitch: 15
+  minPitch: -27
+  maxPitch: 68
+  mouse: 0.115
+  stick: 160
+  followTime: 0.055
+  returnTime: 0.17
+  probe: 0.16
+  lockCursor: 1

@@ -1,0 +1,77 @@
+{
+  "name": "Rat_Input_Actions",
+  "maps": [
+    {
+      "name": "Player",
+      "actions": [
+        {
+          "name": "Move",
+          "type": "Value",
+          "expectedControlType": "Vector2"
+        },
+        {
+          "name": "Look",
+          "type": "Value",
+          "expectedControlType": "Vector2"
+        },
+        {
+          "name": "Sprint",
+          "type": "Button",
+          "expectedControlType": "Button"
+        }
+      ],
+      "bindings": [
+        {
+          "action": "Move",
+          "path": "2DVector",
+          "isComposite": true,
+          "name": "WASD"
+        },
+        {
+          "action": "Move",
+          "path": "<Keyboard>/w",
+          "name": "up",
+          "isPartOfComposite": true
+        },
+        {
+          "action": "Move",
+          "path": "<Keyboard>/a",
+          "name": "left",
+          "isPartOfComposite": true
+        },
+        {
+          "action": "Move",
+          "path": "<Keyboard>/s",
+          "name": "down",
+          "isPartOfComposite": true
+        },
+        {
+          "action": "Move",
+          "path": "<Keyboard>/d",
+          "name": "right",
+          "isPartOfComposite": true
+        },
+        {
+          "action": "Move",
+          "path": "<Gamepad>/leftStick"
+        },
+        {
+          "action": "Look",
+          "path": "<Mouse>/delta"
+        },
+        {
+          "action": "Look",
+          "path": "<Gamepad>/rightStick"
+        },
+        {
+          "action": "Sprint",
+          "path": "<Keyboard>/leftShift"
+        },
+        {
+          "action": "Sprint",
+          "path": "<Gamepad>/leftStickPress"
+        }
+      ]
+    }
+  ]
+}
