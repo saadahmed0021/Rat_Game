@@ -709,7 +709,7 @@ BlendTree:
     m_DirectBlendParameter: Blend
     m_Mirror: 0
   - serializedVersion: 2
-    m_Motion: {fileID: -2520879766936131903, guid: aede8d81744d89a4d80fc1bbacb3b1c2, type: 3}
+    m_Motion: {fileID: 7400000, guid: 977ab95d449a79a4086c3f983b5124d2, type: 2}
     m_Threshold: 2
     m_Position: {x: 0, y: 0}
     m_TimeScale: 1
