@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 16c9829ec93040948911398a47634a83, type: 3}
+  m_Name: Restaurant 02
+  m_EditorClassIdentifier: Assembly-CSharp::Restaurant_Data
+  id: juniper-02
+  title: Secondary Restaurant
+  owner: Basil
+  orders:
+  - item: {fileID: 11400000, guid: d10a36d115d9d494fbc35f49d0329d3c, type: 2}
+    reward: 46
+    description: Find {food} inside the human house.
+  - item: {fileID: 11400000, guid: 27d81ec6aa2f2014bb71a6388e1d5a2d, type: 2}
+    reward: 40
+    description: Find {food} inside the human house.
+  - item: {fileID: 11400000, guid: 772c25bc694e98847aa7e98f4c1386d5, type: 2}
+    reward: 56
+    description: Find {food} inside the human house.
+  - item: {fileID: 11400000, guid: 68c9f5d000daf8d448cd6fcb8b8c1ee7, type: 2}
+    reward: 44
+    description: Find {food} inside the human house.
+  - item: {fileID: 11400000, guid: ff2a147f1b7ed184abcef36f5809795b, type: 2}
+    reward: 38
+    description: Find {food} inside the human house.
+  - item: {fileID: 11400000, guid: d1d6436a0cfcf7849ba514d161c6cb3a, type: 2}
+    reward: 38
+    description: Find {food} inside the human house.
+  - item: {fileID: 11400000, guid: 76561e844bf27d442ac6978cdf4a566e, type: 2}
+    reward: 94
+    description: Find {food} inside the human house.
+  - item: {fileID: 11400000, guid: 235200902fccc9644ba58e3bd5678fe5, type: 2}
+    reward: 38
+    description: Find {food} inside the human house.
+  - item: {fileID: 11400000, guid: 6e589f1bd6c4ed34f9fc0b1366d796fd, type: 2}
+    reward: 50
+    description: Find {food} inside the human house.
+  - item: {fileID: 11400000, guid: 8476b89e8f5bca1479feb45bc0ae88cd, type: 2}
+    reward: 80
+    description: Find {food} inside the human house.
+  - item: {fileID: 11400000, guid: ca28b3329561d6947b0c4089eb8488c6, type: 2}
+    reward: 36
+    description: Find {food} inside the human house.
+  - item: {fileID: 11400000, guid: a8b920e8c5f5e56499e20283d554c0bc, type: 2}
+    reward: 70
+    description: Find {food} inside the human house.
+  - item: {fileID: 11400000, guid: 394f68e9cb2faee46aa926c5fa7e9e77, type: 2}
+    reward: 40
+    description: Find {food} inside the human house.
+  - item: {fileID: 11400000, guid: fe1c18b27d4a3114abf371a965f51bfb, type: 2}
+    reward: 46
+    description: Find {food} inside the human house.
+  - item: {fileID: 11400000, guid: 097a9850d824ff14a8ae33f4cc7e6431, type: 2}
+    reward: 35
+    description: Find {food} inside the human house.
+  - item: {fileID: 11400000, guid: ccd3d4c23b99faf4bb8f709131751926, type: 2}
+    reward: 38
+    description: Find {food} inside the human house.
+  - item: {fileID: 11400000, guid: 38253125f3788a442bfeac63d9c98085, type: 2}
+    reward: 54
+    description: Find {food} inside the human house.
+  - item: {fileID: 11400000, guid: a23e32e5000d9b54bafd334e3b70238d, type: 2}
+    reward: 32
+    description: Find {food} inside the human house.
+  - item: {fileID: 11400000, guid: 328db684fd9ba53419a5f4086a3cd8ea, type: 2}
+    reward: 40
+    description: Find {food} inside the human house.
+  archive: {fileID: 11400000, guid: 29ad006bd4be64146bf0944d5418c744, type: 2}
+  introduction:
+  - "Can you find {food} in the house for tonight\u2019s special?"
+  - Take this paper. Riders pencilled in their old guesses for {food}. Even the best
+    spots can be empty.
+  wrong: I asked for {food}. That looks like {held}.
+  searching: Still looking for {food}? The riders only wrote down their best guesses.
+  thanks: Perfect timing. Dinner is on!
+  busy: Finish your delivery for {restaurant} first.
+  offerChoices:
+  - Accept Delivery
+  - Decline
+  - Leave

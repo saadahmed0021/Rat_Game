@@ -1,0 +1,413 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e7dbba8304830e74e8c1383961f73030, type: 3}
+  m_Name: Juniper Field Notes
+  m_EditorClassIdentifier: Assembly-CSharp::Rider_Archive
+  rooms:
+  - id: store
+    title: Store
+    warning: Two riders saw thieves here.
+    passage: The low arch leads back to Burrow.
+    center: {x: -565.5, y: -144.52002}
+    floor: 0
+    days: 12
+    risk: 2
+    encounter: 64
+  - id: dining
+    title: Dining
+    warning: 
+    passage: 
+    center: {x: -367.7, y: -144.94998}
+    floor: 0
+    days: 12
+    risk: 1
+    encounter: -1
+  - id: kitchen
+    title: Kitchen
+    warning: Watch the open floor.
+    passage: 
+    center: {x: -148.40001, y: -142.80002}
+    floor: 0
+    days: 12
+    risk: 3
+    encounter: -1
+  - id: living
+    title: Living
+    warning: 
+    passage: 
+    center: {x: -148.40001, y: 160.35}
+    floor: 0
+    days: 12
+    risk: 0
+    encounter: -1
+  - id: bedroom
+    title: Bedroom
+    warning: 
+    passage: 
+    center: {x: -566.36005, y: 102.299995}
+    floor: 0
+    days: 12
+    risk: 1
+    encounter: -1
+  - id: garage
+    title: Garage
+    warning: 
+    passage: 
+    center: {x: 98.84999, y: 141}
+    floor: 0
+    days: 12
+    risk: 4
+    encounter: -1
+  - id: gallery
+    title: Gallery
+    warning: 
+    passage: 
+    center: {x: -382.75, y: 3.4000082}
+    floor: 0
+    days: 12
+    risk: 0
+    encounter: -1
+  - id: bath
+    title: Bath
+    warning: 
+    passage: 
+    center: {x: -606.35, y: 213.23999}
+    floor: 0
+    days: 12
+    risk: 4
+    encounter: -1
+  - id: entry
+    title: Entry
+    warning: 
+    passage: 
+    center: {x: -399.95, y: 128.1}
+    floor: 0
+    days: 12
+    risk: 0
+    encounter: -1
+  - id: master
+    title: Master
+    warning: No riders logged this floor.
+    passage: 
+    center: {x: -565.5, y: -142.80002}
+    floor: 1
+    days: 12
+    risk: 4
+    encounter: -1
+  - id: upper-bath
+    title: Upper bath
+    warning: 
+    passage: 
+    center: {x: -363.4, y: -142.80002}
+    floor: 1
+    days: 12
+    risk: 4
+    encounter: -1
+  - id: bedroom-2
+    title: Bedroom 2
+    warning: 
+    passage: 
+    center: {x: -148.40001, y: -142.80002}
+    floor: 1
+    days: 12
+    risk: 4
+    encounter: -1
+  - id: landing
+    title: Landing
+    warning: 
+    passage: 
+    center: {x: -513.9, y: 128.1}
+    floor: 1
+    days: 12
+    risk: 4
+    encounter: -1
+  reports:
+  - roomId: store
+    rider: Otis
+    note: Usually picked clean.
+    food: {fileID: 0}
+    category: 0
+    estimate: 5
+    days: 5
+  - roomId: store
+    rider: Otis
+    note: Usually picked clean.
+    food: {fileID: 0}
+    category: 1
+    estimate: 10
+    days: 5
+  - roomId: store
+    rider: Otis
+    note: Usually picked clean.
+    food: {fileID: 0}
+    category: 2
+    estimate: 6
+    days: 5
+  - roomId: store
+    rider: Otis
+    note: Usually picked clean.
+    food: {fileID: 0}
+    category: 3
+    estimate: 10
+    days: 5
+  - roomId: store
+    rider: Otis
+    note: Usually picked clean.
+    food: {fileID: 0}
+    category: 4
+    estimate: 14
+    days: 5
+  - roomId: store
+    rider: Otis
+    note: Usually picked clean.
+    food: {fileID: 0}
+    category: 5
+    estimate: 18
+    days: 5
+  - roomId: store
+    rider: Otis
+    note: Usually picked clean.
+    food: {fileID: 0}
+    category: 6
+    estimate: 22
+    days: 5
+  - roomId: store
+    rider: Otis
+    note: Usually picked clean.
+    food: {fileID: 0}
+    category: 7
+    estimate: 26
+    days: 5
+  - roomId: dining
+    rider: Nell
+    note: Try after supper.
+    food: {fileID: 0}
+    category: 0
+    estimate: 48
+    days: 6
+  - roomId: dining
+    rider: Nell
+    note: Try after supper.
+    food: {fileID: 0}
+    category: 1
+    estimate: 60
+    days: 6
+  - roomId: dining
+    rider: Nell
+    note: Try after supper.
+    food: {fileID: 0}
+    category: 2
+    estimate: 56
+    days: 6
+  - roomId: dining
+    rider: Nell
+    note: Try after supper.
+    food: {fileID: 0}
+    category: 3
+    estimate: 60
+    days: 6
+  - roomId: dining
+    rider: Nell
+    note: Try after supper.
+    food: {fileID: 0}
+    category: 4
+    estimate: 64
+    days: 6
+  - roomId: dining
+    rider: Nell
+    note: Try after supper.
+    food: {fileID: 0}
+    category: 5
+    estimate: 68
+    days: 6
+  - roomId: dining
+    rider: Nell
+    note: Try after supper.
+    food: {fileID: 0}
+    category: 6
+    estimate: 72
+    days: 6
+  - roomId: dining
+    rider: Nell
+    note: Try after supper.
+    food: {fileID: 0}
+    category: 7
+    estimate: 76
+    days: 6
+  - roomId: kitchen
+    rider: Otis
+    note: Best haul on my last round.
+    food: {fileID: 0}
+    category: 0
+    estimate: 78
+    days: 7
+  - roomId: kitchen
+    rider: Otis
+    note: Best haul on my last round.
+    food: {fileID: 0}
+    category: 1
+    estimate: 90
+    days: 7
+  - roomId: kitchen
+    rider: Otis
+    note: Best haul on my last round.
+    food: {fileID: 0}
+    category: 2
+    estimate: 86
+    days: 7
+  - roomId: kitchen
+    rider: Otis
+    note: Best haul on my last round.
+    food: {fileID: 0}
+    category: 3
+    estimate: 90
+    days: 7
+  - roomId: kitchen
+    rider: Otis
+    note: Best haul on my last round.
+    food: {fileID: 0}
+    category: 4
+    estimate: 94
+    days: 7
+  - roomId: kitchen
+    rider: Otis
+    note: Best haul on my last round.
+    food: {fileID: 0}
+    category: 5
+    estimate: 96
+    days: 7
+  - roomId: kitchen
+    rider: Otis
+    note: Best haul on my last round.
+    food: {fileID: 0}
+    category: 6
+    estimate: 96
+    days: 7
+  - roomId: kitchen
+    rider: Otis
+    note: Best haul on my last round.
+    food: {fileID: 0}
+    category: 7
+    estimate: 96
+    days: 7
+  - roomId: living
+    rider: Nell
+    note: Occasional scraps.
+    food: {fileID: 0}
+    category: 0
+    estimate: 12
+    days: 8
+  - roomId: living
+    rider: Nell
+    note: Occasional scraps.
+    food: {fileID: 0}
+    category: 1
+    estimate: 24
+    days: 8
+  - roomId: living
+    rider: Nell
+    note: Occasional scraps.
+    food: {fileID: 0}
+    category: 2
+    estimate: 20
+    days: 8
+  - roomId: living
+    rider: Nell
+    note: Occasional scraps.
+    food: {fileID: 0}
+    category: 3
+    estimate: 24
+    days: 8
+  - roomId: living
+    rider: Nell
+    note: Occasional scraps.
+    food: {fileID: 0}
+    category: 4
+    estimate: 28
+    days: 8
+  - roomId: living
+    rider: Nell
+    note: Occasional scraps.
+    food: {fileID: 0}
+    category: 5
+    estimate: 32
+    days: 8
+  - roomId: living
+    rider: Nell
+    note: Occasional scraps.
+    food: {fileID: 0}
+    category: 6
+    estimate: 36
+    days: 8
+  - roomId: living
+    rider: Nell
+    note: Occasional scraps.
+    food: {fileID: 0}
+    category: 7
+    estimate: 40
+    days: 8
+  - roomId: bedroom
+    rider: Otis
+    note: Rare finds by the wall.
+    food: {fileID: 0}
+    category: 0
+    estimate: 5
+    days: 9
+  - roomId: bedroom
+    rider: Otis
+    note: Rare finds by the wall.
+    food: {fileID: 0}
+    category: 1
+    estimate: 15
+    days: 9
+  - roomId: bedroom
+    rider: Otis
+    note: Rare finds by the wall.
+    food: {fileID: 0}
+    category: 2
+    estimate: 11
+    days: 9
+  - roomId: bedroom
+    rider: Otis
+    note: Rare finds by the wall.
+    food: {fileID: 0}
+    category: 3
+    estimate: 15
+    days: 9
+  - roomId: bedroom
+    rider: Otis
+    note: Rare finds by the wall.
+    food: {fileID: 0}
+    category: 4
+    estimate: 19
+    days: 9
+  - roomId: bedroom
+    rider: Otis
+    note: Rare finds by the wall.
+    food: {fileID: 0}
+    category: 5
+    estimate: 23
+    days: 9
+  - roomId: bedroom
+    rider: Otis
+    note: Rare finds by the wall.
+    food: {fileID: 0}
+    category: 6
+    estimate: 27
+    days: 9
+  - roomId: bedroom
+    rider: Otis
+    note: Rare finds by the wall.
+    food: {fileID: 0}
+    category: 7
+    estimate: 31
+    days: 9

@@ -4,6 +4,16 @@
     {
       "name": "Player",
       "actions": [
+        {"name":"View_Map","type":"Button","expectedControlType":"Button"},
+        {"name":"Choice1","type":"Button","expectedControlType":"Button"},
+        {"name":"Choice2","type":"Button","expectedControlType":"Button"},
+        {"name":"Choice3","type":"Button","expectedControlType":"Button"},
+        {"name":"CloseDocument","type":"Button","expectedControlType":"Button"},
+        {"name":"Backpack","type":"Button","expectedControlType":"Button"},
+        {"name":"PreviousSlot","type":"Button","expectedControlType":"Button"},
+        {"name":"NextSlot","type":"Button","expectedControlType":"Button"},
+        {"name":"Interact","type":"Button","expectedControlType":"Button"},
+        {"name":"DropObject","type":"Button","expectedControlType":"Button"},
         {
           "name": "Move",
           "type": "Value",
@@ -21,6 +31,16 @@
         }
       ],
       "bindings": [
+        {"action":"View_Map","path":"<Keyboard>/m"},
+        {"action":"Choice1","path":"<Keyboard>/1"},
+        {"action":"Choice2","path":"<Keyboard>/2"},
+        {"action":"Choice3","path":"<Keyboard>/3"},
+        {"action":"CloseDocument","path":"<Keyboard>/escape"},
+        {"action":"Backpack","path":"<Keyboard>/tab"},
+        {"action":"PreviousSlot","path":"<Keyboard>/leftArrow"},
+        {"action":"NextSlot","path":"<Keyboard>/rightArrow"},
+        {"action":"Interact","path":"<Keyboard>/e"},
+        {"action":"DropObject","path":"<Keyboard>/g"},
         {
           "action": "Move",
           "path": "2DVector",
@@ -75,3 +95,6 @@
     }
   ]
 }
+
+
+

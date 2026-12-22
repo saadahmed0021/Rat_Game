@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c77f1b1f2bda2074d96ee29d0bd49866, type: 3}
+  m_Name: Medium Cheese
+  m_EditorClassIdentifier: Assembly-CSharp::Carry_Data
+  type: 1
+  point: 2
+  size: {x: 0.065, y: 0.04, z: 0.042}
+  offset: {x: 0, y: 0, z: 0}
+  angles: {x: 0, y: 0, z: 0}
+  weight: 0.08
+  pickup: 1
+  drop: 1
+  sprint: 0
+  jump: 0
+  speed: 0.75

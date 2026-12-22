@@ -3,6 +3,7 @@ using UnityEngine.InputSystem;
 public class Rat_Input:MonoBehaviour {
  public InputActionAsset actions;
  InputActionMap map;
+ public InputAction Action(string actionName) => map.FindAction(actionName,true);
  InputAction move,look,sprint;
  public Vector2 Move=>Vector2.ClampMagnitude(move.ReadValue<Vector2>(),1);
  public bool Sprint=>sprint.IsPressed();
@@ -14,3 +15,4 @@ public class Rat_Input:MonoBehaviour {
  void OnDisable()=>map?.Disable();
  void OnDestroy()=>map?.Dispose();
 }
+
